@@ -1,0 +1,9 @@
+.DS_Store
+build/
+*.hex
+*.elf
+.claude/settings.local.json
+
+# Retailer product photo of a Pro Micro: not ours to redistribute.
+# docs/wiring-final.svg covers the same wiring.
+docs/pro-micro-wiring.jpg

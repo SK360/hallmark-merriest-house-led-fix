@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 690" width="1000" height="690" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1000" height="690" fill="#ffffff"/>
+  <text x="500" y="44" text-anchor="middle" font-size="26" font-weight="bold" fill="#111">Final install wiring</text>
+
+  <!-- Pro Micro -->
+  <rect x="60" y="100" width="230" height="410" rx="14" fill="#1f2328"/>
+  <text x="175" y="140" text-anchor="middle" font-size="22" font-weight="bold" fill="#fff">Pro Micro</text>
+  <text x="175" y="164" text-anchor="middle" font-size="14" fill="#c9d1d9">ATmega32U4 · 5 V / 16 MHz</text>
+  <g font-size="18" font-weight="bold" fill="#fff" text-anchor="end">
+    <text x="276" y="196">Pin 3</text>
+    <text x="276" y="296">VCC</text>
+    <text x="276" y="386">GND</text>
+    <text x="276" y="476">Pin 4</text>
+  </g>
+  <rect x="120" y="488" width="110" height="34" rx="8" fill="#9aa4ae" stroke="#1f2328" stroke-width="3"/>
+  <text x="175" y="511" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f2328">USB-C</text>
+  <text x="175" y="548" text-anchor="middle" font-size="14" fill="#444">to a computer, for updates</text>
+
+  <!-- Ornament main board -->
+  <rect x="690" y="100" width="270" height="340" rx="14" fill="#eef1f4" stroke="#8c959f" stroke-width="2"/>
+  <text x="825" y="134" text-anchor="middle" font-size="19" font-weight="bold" fill="#111">Ornament main board</text>
+  <text x="825" y="156" text-anchor="middle" font-size="13" fill="#555">marked #529-QXD7041</text>
+  <g fill="#c0c7cf" stroke="#57606a" stroke-width="2">
+    <rect x="682" y="182" width="16" height="16"/>
+    <rect x="682" y="282" width="16" height="16"/>
+    <rect x="682" y="372" width="16" height="16"/>
+  </g>
+  <g font-size="16" fill="#111">
+    <text x="710" y="188"><tspan font-weight="bold">RGB1 DIN</tspan></text>
+    <text x="710" y="207" font-size="13" fill="#555">lower-left pad of RGB1</text>
+    <text x="710" y="288"><tspan font-weight="bold">DC+</tspan> pad</text>
+    <text x="710" y="307" font-size="13" fill="#555">cord wires stay as they are</text>
+    <text x="710" y="378"><tspan font-weight="bold">DC−</tspan> pad</text>
+  </g>
+  <g transform="translate(722,418)">
+    <circle r="11" fill="none" stroke="#e8710a" stroke-width="3"/>
+    <path d="M-6,-6 L6,6 M6,-6 L-6,6" stroke="#e8710a" stroke-width="3"/>
+  </g>
+  <text x="742" y="417" font-size="13" fill="#b35400" font-weight="bold">Only if LEDs stay dark:</text>
+  <text x="742" y="434" font-size="13" fill="#b35400" font-weight="bold">lift U1's data leg (pin 15)</text>
+
+  <!-- Data: pin 3 -> 330R -> RGB1 DIN -->
+  <path d="M290,190 H450 M530,190 H682" stroke="#1a7f37" stroke-width="5" fill="none"/>
+  <rect x="450" y="176" width="80" height="28" rx="4" fill="#fff" stroke="#1a7f37" stroke-width="4"/>
+  <text x="490" y="166" text-anchor="middle" font-size="16" font-weight="bold" fill="#1a7f37">330 Ω (optional)</text>
+  <text x="490" y="226" text-anchor="middle" font-size="13" fill="#1a7f37">or a plain wire; if used, near the LED end</text>
+
+  <!-- Power: DC+ -> Schottky -> VCC (stripe toward VCC) -->
+  <path d="M290,290 H452 M512,290 H682" stroke="#cf222e" stroke-width="5" fill="none"/>
+  <path d="M512,272 L512,308 L460,290 Z" fill="#cf222e"/>
+  <rect x="453" y="270" width="7" height="40" fill="#cf222e"/>
+  <text x="482" y="262" text-anchor="middle" font-size="16" font-weight="bold" fill="#cf222e">Schottky diode (optional)</text>
+  <text x="482" y="332" text-anchor="middle" font-size="13" fill="#cf222e">or a plain wire; if used, stripe toward VCC</text>
+
+  <!-- Ground -->
+  <path d="M290,380 H682" stroke="#111" stroke-width="5" fill="none"/>
+
+  <!-- Button: pin 4 -> button -> GND -->
+  <path d="M290,470 H360 M430,470 H480 V380" stroke="#8250df" stroke-width="5" fill="none"/>
+  <circle cx="480" cy="380" r="7" fill="#111"/>
+  <circle cx="364" cy="470" r="5" fill="#8250df"/>
+  <circle cx="426" cy="470" r="5" fill="#8250df"/>
+  <path d="M360,454 L430,454 M395,454 V438 M383,438 H407" stroke="#8250df" stroke-width="4" fill="none"/>
+  <text x="580" y="468" text-anchor="middle" font-size="16" font-weight="bold" fill="#8250df">Ornament's button</text>
+  <text x="580" y="487" text-anchor="middle" font-size="13" fill="#8250df">desoldered from the KEY pads,</text>
+  <text x="580" y="504" text-anchor="middle" font-size="13" fill="#8250df">no resistor needed</text>
+
+  <!-- Notes -->
+  <g font-size="15" fill="#222">
+    <circle cx="70" cy="595" r="6" fill="#1a7f37"/>
+    <text x="86" y="600">Data: the chain runs RGB1 → RGB4 → base harness → snowman → Mickey. The resistor protects RGB1's input.</text>
+    <circle cx="70" cy="625" r="6" fill="#cf222e"/>
+    <text x="86" y="630">Power: the diode is only needed to connect USB and the power cord at the same time.</text>
+    <circle cx="70" cy="655" r="6" fill="#111"/>
+    <text x="86" y="660">Without the diode, always UNPLUG the power cord before plugging in USB.</text>
+  </g>
+</svg>
