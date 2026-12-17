@@ -39,7 +39,11 @@ If you have a different ornament with the same symptoms, the test sketches in th
 
 ## Wiring
 
-The diagram at the top shows the finished wiring. These photos show the board's pads:
+The diagram at the top shows the finished wiring. This photo shows where each wire goes on the ornament's main board:
+
+![Solder points on the ornament's main board](docs/board-solder-points.jpg)
+
+These older photos, from diagnosing the board, show more of its pads:
 
 - [Board pads and test points](docs/board-probe-points.jpg)
 - [Bench-test wiring](docs/board-wiring-bench-test.jpg), a temporary setup for testing before final assembly, with the Pro Micro powered from USB. Its step 4 (lifting U1's leg) is only needed if the LEDs stay dark.

@@ -31,7 +31,7 @@ Replace the dead LED controller in a Hallmark Keepsake ornament with a Pro Micro
 
 - U1's data leg (bottom row, 2nd from the right as photographed; pin 15 if pin 1 is by the dot) does NOT need lifting on the reference build: the dead U1 doesn't drive the line. Lift it or cut its trace only if the LEDs stay dark with the wiring and upload confirmed good (a failed chip could hold the line).
 - The resistor and diode are optional (the reference build has neither). The resistor protects RGB1's data input; the diode only matters if USB and the cord are connected at the same time. Without the diode, the cord's 5 V back-feeds the computer's USB port if both are connected, so tell users to unplug the cord before plugging in USB.
-- Diagrams: `docs/wiring-final.svg` (final install), `docs/board-probe-points.jpg`, `docs/board-wiring-bench-test.jpg`.
+- Diagrams: `docs/wiring-final.svg` (final install), `docs/board-solder-points.jpg` (annotated photo of the final-install solder points), `docs/board-probe-points.jpg`, `docs/board-wiring-bench-test.jpg`.
 
 ## Toolchain
 
